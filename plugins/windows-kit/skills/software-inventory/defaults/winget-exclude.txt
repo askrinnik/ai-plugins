@@ -1,0 +1,44 @@
+# Default winget IDs that never go into install-winget.json, on any computer.
+# One ID per line; * is a wildcard; text after # is a comment.
+# Per-computer additions go to <inventory>\rules\winget-exclude.txt.
+
+# Installed with Windows or by Windows Update
+Microsoft.Edge
+Microsoft.EdgeWebView2Runtime
+Microsoft.OneDrive
+Microsoft.AppInstaller
+Microsoft.Outlook
+Microsoft.365Copilot
+Microsoft.Copilot
+Microsoft.Teams.Classic
+
+# Installed in a special way (see the "Manual installation" section of the snapshot README)
+Microsoft.VisualStudio.*            # needs --override with a .vsconfig file
+Microsoft.WSL                       # wsl --install --no-distribution
+
+# Drivers and vendor tools: the computer maker's tool and Windows Update install them
+Nvidia.*
+Intel.*
+AMD.*
+Realtek.*
+Dell.*
+Lenovo.*
+HP.*
+ASUS.*
+
+# Runtimes and libraries that other installers bring
+Microsoft.VCRedist.*
+Microsoft.VCLibs.*
+Microsoft.UI.Xaml.*
+Microsoft.WindowsAppRuntime.*
+Microsoft.DotNet.DesktopRuntime.*
+Microsoft.DotNet.Runtime.*
+Microsoft.DotNet.AspNetCore.*
+Microsoft.DotNet.HostingBundle.*
+Microsoft.DotNet.Native.*
+Microsoft.DotNet.Framework.*
+Microsoft.CLRTypesSQLServer.*
+Microsoft.SQLServer.OLEDBDriver.*
+Microsoft.msodbcsql.17
+Microsoft.WebDeploy
+Oracle.JavaRuntimeEnvironment

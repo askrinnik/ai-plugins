@@ -1,0 +1,3 @@
+"Location","SubFolder","Name","Type","Target","Arguments","WorkingDir","TargetExists"
+"UserDesktop","","KitBackup",".lnk","C:\Tools\KitBackup\kb.exe","","","True"
+"UserDesktop","","NewTool Portable Editor",".lnk","C:\Tools\NewTool\edit.exe","","","True"

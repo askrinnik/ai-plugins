@@ -1,0 +1,6 @@
+"Name","Version","Publisher","InstallDate","Scope","SystemComponent","HasParent","InstallLocation","DisplayIcon","UninstallString","KeyName"
+"Alpha Editor 1.3","1.3","Contoso","20260210","HKLM64","False","False","C:\Program Files\Alpha","","","AlphaEditor"
+"Beta Notes","4.2","Fabrikam","20260105","HKCU","False","False","","","""C:\Tools\BetaNotes\unins000.exe""","BetaNotes"
+"Epsilon CLI 2.0","2.0","Northwind","20260215","HKLM64","False","False","C:\Program Files\Epsilon","","","EpsilonCli"
+"Gamma Runtime","9.1","Contoso","20260105","HKLM64","True","False","","","","GammaRuntime"
+"Kit","2.1","Kit Team","20260105","HKLM64","False","False","C:\Program Files\Kit","","","Kit"

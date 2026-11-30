@@ -51,6 +51,9 @@ how to register it and install, update and remove a plugin. This file is for the
   `tests/jobsearch-kit/README.md`.
 - If you change an issue-kit script, hook or the configuration defaults, run the issue-kit tests:
   `pwsh -File tests/issue-kit/Test-IssueKit.ps1`. They start no model session. See `tests/issue-kit/README.md`.
+- If you change a windows-kit script or `defaults/winget-exclude.txt`, run the windows-kit tests:
+  `pwsh -File tests/windows-kit/Test-WindowsKit.ps1` (fictional raw data); add `-Live` to also run the collection on
+  this computer. They start no model session. See `tests/windows-kit/README.md`.
 - If you change a jobsearch-kit skill, run its fixtures: `pwsh -File tests/jobsearch-kit/scripts/Run-Tests.ps1
   -Fixture <names> -Note "<what changed>"`, or use the `jobsearch-kit-tests` skill of this repository. The sessions
   use the Claude usage limit: check the plan with `-DryRun` first.

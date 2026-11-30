@@ -1,0 +1,8 @@
+{
+  "name": "windows-kit",
+  "description": "Windows workstation tools. Skill software-inventory lists the installed and portable programs, the VS Code, Visual Studio and browser extensions and the npm, Python, .NET, Rust and WSL tools, drafts a winget import file and shows what changed since the previous inventory, so that the environment can be restored after a Windows reinstall.",
+  "version": "0.1.0",
+  "author": {
+    "name": "askrinnik"
+  }
+}
