@@ -1,0 +1,7 @@
+"Name","Version","Publisher","InstallDate","Scope","SystemComponent","HasParent","InstallLocation","DisplayIcon","UninstallString","KeyName"
+"Alpha Editor 1.2","1.2","Contoso","20260105","HKLM64","False","False","C:\Program Files\Alpha","","","AlphaEditor"
+"Beta Notes","4.1","Fabrikam","20260105","HKCU","False","False","","","""C:\Tools\BetaNotes\unins000.exe""","BetaNotes"
+"Delta Player 3.0.1","3.0.1","Northwind","20260105","HKLM32","False","False","C:\Program Files (x86)\Delta","","","DeltaPlayer"
+"Gamma Runtime","9.0","Contoso","20260105","HKLM64","True","False","","","","GammaRuntime"
+"Kit","2.0","Kit Team","20260105","HKLM64","False","False","C:\Program Files\Kit","","","Kit"
+"Visual C++ Redistributable 14","14.0","Microsoft Corporation","20260105","HKLM32","False","False","","","","VCRedist"

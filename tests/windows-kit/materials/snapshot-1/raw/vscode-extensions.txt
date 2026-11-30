@@ -1,0 +1,1 @@
+contoso.lint@1.0.0

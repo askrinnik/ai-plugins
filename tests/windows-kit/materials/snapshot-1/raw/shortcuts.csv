@@ -1,0 +1,3 @@
+"Location","SubFolder","Name","Type","Target","Arguments","WorkingDir","TargetExists"
+"UserDesktop","","KitBackup",".lnk","C:\Tools\KitBackup\kb.exe","","","True"
+"UserDesktop","","Alpha Editor",".lnk","C:\Program Files\Alpha\alpha.exe","","","True"

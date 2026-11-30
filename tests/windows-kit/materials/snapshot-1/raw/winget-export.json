@@ -1,0 +1,4 @@
+{ "Sources": [ { "Packages": [
+  { "PackageIdentifier": "Alpha.Editor" }, { "PackageIdentifier": "Beta.Notes" }, { "PackageIdentifier": "Delta.Player" },
+  { "PackageIdentifier": "Fabrikam.Chat" }, { "PackageIdentifier": "Kit.Kit" }, { "PackageIdentifier": "Microsoft.VCRedist.2015+.x64" } ],
+  "SourceDetails": { "Argument": "https://cdn.winget.microsoft.com/cache", "Identifier": "Microsoft.Winget.Source_8wekyb3d8bbwe", "Name": "winget", "Type": "Microsoft.PreIndexed.Package" } } ] }

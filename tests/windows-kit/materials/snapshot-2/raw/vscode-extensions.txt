@@ -1,0 +1,2 @@
+contoso.lint@1.1.0
+contoso.format@0.9.0
